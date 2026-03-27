@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/VenYou.Api/VenYou.Api.csproj" />
+  </Folder>
+</Solution>

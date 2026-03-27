@@ -1,0 +1,44 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE / Editor
+.vs/
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.sw?
+*.suo
+*.user
+*.rsuser
+
+# .NET build output
+**/bin/
+**/obj/
+TestResults/
+artifacts/
+
+# NuGet
+*.nupkg
+packages/
+
+# Frontend (Vite/React)
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+frontend/coverage/
+frontend/*.local
